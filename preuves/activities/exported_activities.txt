@@ -1,0 +1,8 @@
+dz> run app.activity.info -a com.example.vulnerableapp
+Package: com.example.vulnerableapp
+  com.example.vulnerableapp.LoginActivity
+    Exported: True
+    Permission: null
+  com.example.vulnerableapp.UserProfileActivity
+    Exported: True
+    Permission: com.example.vulnerableapp.permission.BASIC

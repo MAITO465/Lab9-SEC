@@ -1,0 +1,5 @@
+dz> run app.broadcast.info -a com.example.vulnerableapp
+Package: com.example.vulnerableapp
+  com.example.vulnerableapp.BootReceiver
+    Exported: True
+    Permission: null

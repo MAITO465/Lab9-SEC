@@ -1,0 +1,5 @@
+dz> run app.service.info -a com.example.vulnerableapp
+Package: com.example.vulnerableapp
+  com.example.vulnerableapp.DataSyncService
+    Exported: True
+    Permission: null

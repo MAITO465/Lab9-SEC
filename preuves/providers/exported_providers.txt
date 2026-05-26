@@ -1,0 +1,5 @@
+dz> run app.provider.info -a com.example.vulnerableapp
+Package: com.example.vulnerableapp
+  com.example.vulnerableapp.UserDataProvider
+    Exported: True
+    Permission: Read/Write Access (no custom permissions)
